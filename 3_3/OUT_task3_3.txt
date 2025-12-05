@@ -1,0 +1,155 @@
+1 задание
+       Unnamed: 0  DR Number Date Reported Date Occurred  Time Occurred  ...  Crime Code 3 Crime Code 4                                   Address     Cross Street             Location 
+0          246798  100509940    2010-04-25    2010-04-25           1630  ...           NaN          NaN                                 CAL YACHT  MARINA SLIP D17  (33.7753, -118.2456)
+1         1179557  151917155    2015-08-27    2015-08-27            430  ...           NaN          NaN  14000    ASTORIA                      ST              NaN   (34.312, -118.4383)
+2         1527668  172008833    2017-04-04    2017-04-03           1000  ...           NaN          NaN    500    LORRAINE                     BL              NaN    (34.0653, -118.32)
+3           94687  101117037    2010-08-03    2010-08-02           2120  ...           NaN          NaN   1400    HEPNER                       AV              NaN  (34.1318, -118.1957)
+4         1376548  161711262    2016-06-02    2016-06-02           1240  ...           NaN          NaN   9300    TAMPA                        AV              NaN   (34.244, -118.5583)
+...           ...        ...           ...           ...            ...  ...           ...          ...                                       ...              ...                   ...
+39603      578788  120807089    2012-03-14    2012-03-13           1800  ...           NaN          NaN    200    HOMEWOOD                     RD              NaN  (34.0611, -118.4808)
+39604      689546  121913469    2012-06-09    2012-05-16           1100  ...           NaN          NaN   8500    SALOMA                       AV              NaN  (34.2247, -118.4585)
+39605      732887  131504570    2013-01-12    2013-01-11           2040  ...           NaN          NaN   6000    VINELAND                     AV              NaN  (34.1794, -118.3703)
+39606      817432  140314742    2014-06-30    2014-06-20           1700  ...           NaN          NaN   3700 W  27TH                         ST              NaN  (34.0312, -118.3251)
+39607      599651  121013912    2012-07-31    2012-07-30           2240  ...           NaN          NaN  18500    SHERMAN                      WY              NaN                (0, 0)
+
+[39608 rows x 27 columns]
+2 задание
+39608
+3 задание
+Unnamed: 0                  int64
+DR Number                   int64
+Date Reported              object
+Date Occurred              object
+Time Occurred               int64
+Area ID                     int64
+Area Name                  object
+Reporting District          int64
+Crime Code                  int64
+Crime Code Description     object
+MO Codes                   object
+Victim Age                float64
+Victim Sex                 object
+Victim Descent             object
+Premise Code              float64
+Premise Description        object
+Weapon Used Code          float64
+Weapon Description         object
+Status Code                object
+Status Description         object
+Crime Code 1              float64
+Crime Code 2              float64
+Crime Code 3              float64
+Crime Code 4              float64
+Address                    object
+Cross Street               object
+Location                   object
+dtype: object
+4 задание
+Unnamed: 0                39608
+DR Number                 39608
+Date Reported              2809
+Date Occurred              2808
+Time Occurred               900
+Area ID                      21
+Area Name                    21
+Reporting District         1135
+Crime Code                  115
+Crime Code Description      113
+MO Codes                  14019
+Victim Age                   90
+Victim Sex                    4
+Victim Descent               17
+Premise Code                189
+Premise Description         170
+Weapon Used Code             65
+Weapon Description           65
+Status Code                   6
+Status Description            6
+Crime Code 1                116
+Crime Code 2                 67
+Crime Code 3                  9
+Crime Code 4                  2
+Address                   19762
+Cross Street               2064
+Location                  19048
+dtype: int64
+5 задание
+217184
+6 задание
+Victim Sex
+M    18564
+F    16792
+X      619
+H        2
+Name: count, dtype: int64
+Жертв среди мужчин больше, чем среди женщин
+6 задание
+                                                    count
+Crime Code Description
+BATTERY - SIMPLE ASSAULT                             3581
+VEHICLE - STOLEN                                     3048
+BURGLARY FROM VEHICLE                                3038
+BURGLARY                                             2938
+THEFT PLAIN - PETTY ($950 & UNDER)                   2866
+THEFT OF IDENTITY                                    2522
+INTIMATE PARTNER - SIMPLE ASSAULT                    2147
+VANDALISM - FELONY ($400 & OVER, ALL CHURCH VAN...   2027
+VANDALISM - MISDEAMEANOR ($399 OR UNDER)             1759
+ASSAULT WITH DEADLY WEAPON, AGGRAVATED ASSAULT       1656
+6 задание
+
+ТОП-10 преступлений для женщин:
+Crime Code Description
+BATTERY - SIMPLE ASSAULT                                        1838
+INTIMATE PARTNER - SIMPLE ASSAULT                               1764
+BURGLARY FROM VEHICLE                                           1361
+THEFT PLAIN - PETTY ($950 & UNDER)                              1294
+THEFT OF IDENTITY                                               1251
+BURGLARY                                                        1234
+VANDALISM - FELONY ($400 & OVER, ALL CHURCH VANDALISMS) 0114     792
+VANDALISM - MISDEAMEANOR ($399 OR UNDER)                         777
+CRIMINAL THREATS - NO WEAPON DISPLAYED                           589
+THEFT-GRAND ($950.01 & OVER)EXCPT,GUNS,FOWL,LIVESTK,PROD0036     579
+Name: count, dtype: int64
+
+ТОП-10 преступлений для мужчин:
+Crime Code Description
+BATTERY - SIMPLE ASSAULT                                        1731
+BURGLARY FROM VEHICLE                                           1665
+BURGLARY                                                        1632
+THEFT PLAIN - PETTY ($950 & UNDER)                              1499
+THEFT OF IDENTITY                                               1262
+ASSAULT WITH DEADLY WEAPON, AGGRAVATED ASSAULT                  1213
+VANDALISM - FELONY ($400 & OVER, ALL CHURCH VANDALISMS) 0114    1185
+ROBBERY                                                         1024
+VANDALISM - MISDEAMEANOR ($399 OR UNDER)                         938
+THEFT-GRAND ($950.01 & OVER)EXCPT,GUNS,FOWL,LIVESTK,PROD0036     791
+Name: count, dtype: int64
+6 задание
+Victim Descent
+H    13488
+Name: count, dtype: int64
+7 задание
+Районы отсортированные по количеству преступлений (от самого опасного к самому безопасному):
+      Area Name  Crime Count
+0   77th Street         2752
+1     Southwest         2633
+2   N Hollywood         2192
+3       Pacific         2100
+4     Southeast         2086
+5       Mission         2008
+6     Northeast         1918
+7      Van Nuys         1896
+8    Devonshire         1873
+9     Hollywood         1861
+10       Newton         1806
+11      Topanga         1762
+12      Olympic         1758
+13       Harbor         1724
+14  West Valley         1683
+15      Central         1652
+16      West LA         1645
+17      Rampart         1628
+18     Wilshire         1587
+19   Hollenbeck         1552
+20     Foothill         1492

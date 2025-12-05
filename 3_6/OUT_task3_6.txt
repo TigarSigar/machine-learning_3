@@ -1,0 +1,166 @@
+1 задание
+   index  year  month  day  min_t average_t  max_t rainfall
+0  29838  1960      1    1   -6.9      -5.4   -3.8      NaN
+1  29838  1960      1    2  -14.4     -10.0   -6.7      0.5
+2  29838  1960      1    3  -21.7     -19.7  -13.4      0.0
+3  29838  1960      1    4  -24.9     -21.4  -16.9      0.0
+4  29838  1960      1    5  -18.3      -8.0   -3.3      4.1
+2 задание
+   year  month  day  min_t average_t  max_t rainfall
+0  1960      1    1   -6.9      -5.4   -3.8      NaN
+1  1960      1    2  -14.4     -10.0   -6.7      0.5
+2  1960      1    3  -21.7     -19.7  -13.4      0.0
+3  1960      1    4  -24.9     -21.4  -16.9      0.0
+4  1960      1    5  -18.3      -8.0   -3.3      4.1
+3 задание
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 22281 entries, 0 to 22280
+Data columns (total 7 columns):
+ #   Column     Non-Null Count  Dtype
+---  ------     --------------  -----
+ 0   year       22281 non-null  int64
+ 1   month      22281 non-null  int64
+ 2   day        22281 non-null  int64
+ 3   min_t      22255 non-null  object
+ 4   average_t  22255 non-null  object
+ 5   max_t      21717 non-null  object
+ 6   rainfall   22252 non-null  object
+dtypes: int64(3), object(4)
+memory usage: 1.2+ MB
+None
+4 задание
+      1960  1961  1962  1963  1964  1965  1966  1967  1968  1969  1970  1971  1972  1973  1974  ...  2012  2013  2014  2015  2016  2017  2018  2019  2020  average_t  day  max_t  min_t  month  rainfall
+year                                                                                            ...
+1960   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  ...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN        NaN  NaN    NaN    NaN    NaN       NaN 
+1961   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  ...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN        NaN  NaN    NaN    NaN    NaN       NaN 
+1962   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  ...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN        NaN  NaN    NaN    NaN    NaN       NaN 
+1963   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  ...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN        NaN  NaN    NaN    NaN    NaN       NaN 
+1964   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  ...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN        NaN  NaN    NaN    NaN    NaN       NaN 
+...    ...   ...   ...   ...   ...   ...   ...   ...   ...   ...   ...   ...   ...   ...   ...  ...   ...   ...   ...   ...   ...   ...   ...   ...   ...        ...  ...    ...    ...    ...       ... 
+2016   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  ...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN        NaN  NaN    NaN    NaN    NaN       NaN 
+2017   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  ...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN        NaN  NaN    NaN    NaN    NaN       NaN 
+2018   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  ...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN        NaN  NaN    NaN    NaN    NaN       NaN 
+2019   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  ...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN        NaN  NaN    NaN    NaN    NaN       NaN 
+2020   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN  ...   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN   NaN        NaN  NaN    NaN    NaN    NaN       NaN 
+
+[61 rows x 67 columns]
+year
+1960    0.0
+1961    0.0
+1962    0.0
+1963    0.0
+1964    0.0
+       ...
+2016    0.0
+2017    0.0
+2018    0.0
+2019    0.0
+2020    0.0
+Length: 61, dtype: float64
+
+Больше всего пропусков в данных за 1960 год
+5 задание
+       year  month  day  min_t average_t  max_t rainfall       date
+0      1960      1    1   -6.9      -5.4   -3.8      NaN 1960-01-01
+1      1960      1    2  -14.4     -10.0   -6.7      0.5 1960-01-02
+2      1960      1    3  -21.7     -19.7  -13.4      0.0 1960-01-03
+3      1960      1    4  -24.9     -21.4  -16.9      0.0 1960-01-04
+4      1960      1    5  -18.3      -8.0   -3.3      4.1 1960-01-05
+...     ...    ...  ...    ...       ...    ...      ...        ...
+22276  2020     12   27  -41.7     -36.3  -32.8      0.0 2020-12-27
+22277  2020     12   28  -40.1     -34.2  -25.5      0.0 2020-12-28
+22278  2020     12   29  -28.2     -23.9  -18.6      0.0 2020-12-29
+22279  2020     12   30  -21.8     -13.6   -9.9      0.8 2020-12-30
+22280  2020     12   31  -23.2     -19.0  -10.0      1.4 2020-12-31
+
+[22281 rows x 8 columns]
+year                  int64
+month                 int64
+day                   int64
+min_t                object
+average_t            object
+max_t                object
+rainfall             object
+date         datetime64[ns]
+dtype: object
+6 задание
+       year  month  day  min_t  average_t  max_t  rainfall       date  temp_range  prev_dry_days
+0      1960      1    1   -6.9       -5.4   -3.8       NaN 1960-01-01         3.1              0
+1      1960      1    2  -14.4      -10.0   -6.7       0.5 1960-01-02         7.7              1
+2      1960      1    3  -21.7      -19.7  -13.4       0.0 1960-01-03         8.3              0
+3      1960      1    4  -24.9      -21.4  -16.9       0.0 1960-01-04         8.0              1
+4      1960      1    5  -18.3       -8.0   -3.3       4.1 1960-01-05        15.0              2
+...     ...    ...  ...    ...        ...    ...       ...        ...         ...            ...
+22276  2020     12   27  -41.7      -36.3  -32.8       0.0 2020-12-27         8.9              1
+22277  2020     12   28  -40.1      -34.2  -25.5       0.0 2020-12-28        14.6              2
+22278  2020     12   29  -28.2      -23.9  -18.6       0.0 2020-12-29         9.6              3
+22279  2020     12   30  -21.8      -13.6   -9.9       0.8 2020-12-30        11.9              4
+22280  2020     12   31  -23.2      -19.0  -10.0       1.4 2020-12-31        13.2              0
+
+[22281 rows x 10 columns]
+7 задание
+27
+8 задание
+year
+1960   -0.113934
+1961    2.424384
+1962    3.326849
+1963    3.461264
+1964    2.291803
+          ...
+2016    3.021858
+2017    3.512329
+2018    1.607397
+2019    3.413973
+2020    4.776503
+Name: average_t, Length: 61, dtype: float64
+year
+1960    472.6
+1961    517.8
+1962    368.7
+1963    430.3
+1964    425.3
+        ...
+2016    488.8
+2017    498.2
+2018    442.4
+2019    375.4
+2020    437.2
+Name: rainfall, Length: 61, dtype: float64
+Самый теплый год: 2020 (средняя температура: 4.78°C)
+Самый холодный год: 1969 (средняя температура: -0.56°C)
+Год с наибольшим количеством осадков: 1970 (осадки: 576.10 мм)
+Год с наименьшим количеством осадков: 1973 (осадки: 258.00 мм)
+9 задание
+Дней со средней температурой ниже -30°C: 241
+            date  average_t
+17    1960-01-18      -31.2
+18    1960-01-19      -33.2
+323   1960-11-19      -30.1
+361   1960-12-27      -30.2
+373   1961-01-08      -34.5
+...          ...        ...
+21585 2019-02-05      -32.0
+21588 2019-02-08      -32.8
+22275 2020-12-26      -31.6
+22276 2020-12-27      -36.3
+22277 2020-12-28      -34.2
+
+[241 rows x 2 columns]
+
+Дней с температурой выше 27°C и засухой более 3 дней: 14
+            date  average_t  prev_dry_days
+1270  1963-06-24       27.4              8
+1993  1965-06-16       27.2              4
+1994  1965-06-17       27.8              5
+2020  1965-07-13       28.3              9
+2029  1965-07-22       27.3             18
+3471  1969-07-03       27.1              4
+3472  1969-07-04       28.9              5
+3473  1969-07-05       27.9              6
+5305  1974-07-11       27.8             18
+6381  1977-06-21       27.2             24
+8601  1983-07-20       27.2              6
+10395 1988-06-17       28.3              6
+11884 1992-07-15       28.0              6
+15563 2002-08-11       28.5              9

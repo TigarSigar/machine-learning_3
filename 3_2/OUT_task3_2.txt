@@ -1,0 +1,35 @@
+1 задание
+Тип данных cheer: float64
+  ru_name            en_name     class  cheer
+0    Вжик     Zipper the Fly       fly    0.7
+1   Гайка  Gadget Hackwrench     mouse    NaN
+2    Дейл               Dale  chipmunk    1.0
+3  Рокфор      Monterey Jack     mouse    0.8
+4     Чип               Chip  chipmunk    0.2
+2 задание
+5
+3 задание
+4
+4 задание
+Monterey Jack
+5 задание
+  ru_name            en_name     class
+1   Гайка  Gadget Hackwrench     mouse
+2    Дейл               Dale  chipmunk
+3  Рокфор      Monterey Jack     mouse
+6 задание
+  ru_name            en_name     class  cheer
+0    Вжик     Zipper the Fly       fly    0.7
+1   Гайка  Gadget Hackwrench     mouse    NaN
+2    Дейл               Dale  chipmunk    1.0
+3  Рокфор      Monterey Jack     mouse    0.8
+4     Чип               Chip  chipmunk    0.2
+7 задание
+  ru_name            en_name     class  cheer  logcheer
+0    Вжик     Zipper the Fly       fly    0.7 -0.356675
+1   Гайка  Gadget Hackwrench     mouse    NaN       NaN
+2    Дейл               Dale  chipmunk    1.0  0.000000
+3  Рокфор      Monterey Jack     mouse    0.8 -0.223144
+4     Чип               Chip  chipmunk    0.2 -1.609438
+8 задание
+['fly' 'mouse' 'chipmunk'] [2 2 1]

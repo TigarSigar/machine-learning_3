@@ -1,0 +1,179 @@
+1 задание
+   Unnamed: 0            ctry  fh09  polity09  gini  fparl08  mena  lati  cari  east  sovi  afri  corr0509  Unnamed: 13
+0           0     Afghanistan   6.0       0.0   NaN    25.87     0     0     0     0     0     0 -1.550910          NaN
+1           1         Albania   3.0       9.0  33.0     7.14     0     0     0     0     1     0 -0.580513          NaN
+2           2         Algeria   5.5       2.0  35.3     6.48     1     0     0     0     0     0 -0.434654          NaN
+3           3  American Samoa   NaN       NaN   NaN      NaN     0     0     0     0     0     0  0.442991          NaN
+4           4         Andorra   1.0       NaN   NaN    25.00     0     0     0     0     0     0  1.307767          NaN
+2 задание
+     Unnamed: 0                  ctry  fh09  polity09  gini  fparl08  mena  lati  cari  east  sovi  afri  corr0509  Unnamed: 13
+0             0           Afghanistan   6.0       0.0   NaN    25.87     0     0     0     0     0     0 -1.550910          NaN
+2             2               Algeria   5.5       2.0  35.3     6.48     1     0     0     0     0     0 -0.434654          NaN
+5             5                Angola   5.5      -2.0  58.6    37.27     0     0     0     0     0     0 -1.292684          NaN
+12           12            Azerbaijan   5.5      -7.0  16.8    11.38     0     0     0     0     0     0 -1.026767          NaN
+14           14               Bahrain   5.5      -7.0   NaN    13.75     1     0     0     0     0     0  0.368445          NaN
+17           17               Belarus   6.5      -7.0  28.8    32.53     0     0     0     0     0     0 -0.765586          NaN
+27           27     Brunei Darussalam   5.5       NaN   NaN      NaN     0     0     0     1     0     0  0.442705          NaN
+31           31              Cambodia   5.5       2.0  44.2    15.76     0     0     0     1     0     0 -1.151233          NaN
+32           32              Cameroon   6.0      -4.0  44.6    13.89     0     0     0     0     0     1 -1.000362          NaN
+37           37                  Chad   6.5      -2.0  39.8     5.16     0     0     0     0     0     1 -1.346880          NaN
+40           40                 China   6.5      -7.0  41.5    21.33     0     0     0     1     0     0 -0.568752          NaN
+43           43      Congo, Dem. Rep.   6.0       5.0  44.4     7.73     0     0     0     0     0     1 -1.428074          NaN
+44           44           Congo, Rep.   5.5      -4.0  47.3     9.18     0     0     0     0     0     1 -1.113118          NaN
+46           46         Cote d'Ivoire   5.5       0.0  48.4     8.87     0     0     0     0     0     1 -1.198933          NaN
+48           48                  Cuba   6.5      -7.0   NaN    43.16     0     1     0     0     0     0  0.128068          NaN
+56           56      Egypt, Arab Rep.   5.5      -3.0  32.1     3.68     1     0     0     0     0     0 -0.579147          NaN
+58           58     Equatorial Guinea   7.0      -5.0   NaN     6.00     0     0     0     0     0     1 -1.606632          NaN
+59           59               Eritrea   7.0      -7.0   NaN    22.00     0     0     0     0     0     1 -0.252516          NaN
+67           67                 Gabon   5.5       3.0  41.5    16.11     0     0     0     0     0     1 -0.856973          NaN
+78           78                Guinea   6.5      -1.0  43.3      NaN     0     0     0     0     0     1 -1.165716          NaN
+88           88    Iran, Islamic Rep.   6.0      -7.0  38.3     2.80     1     0     0     0     0     0 -0.600917          NaN
+89           89                  Iraq   5.5       0.0  38.3    25.45     1     0     0     0     0     0 -1.462697          NaN
+96           96                Jordan   5.5      -3.0  37.7     8.48     1     0     0     0     0     0  0.349112          NaN
+97           97            Kazakhstan   5.5      -6.0  30.9    12.34     0     0     0     0     0     0 -0.937653          NaN
+100         100      Korea, Dem. Rep.   7.0      -9.0   NaN    20.09     0     0     0     1     0     0 -1.563176          NaN
+104         104       Kyrgyz Republic   5.5       1.0  33.5    25.56     0     0     0     0     0     0 -1.174855          NaN
+105         105               Lao PDR   6.5      -7.0  32.6    25.22     0     0     0     1     0     0 -1.206055          NaN
+110         110                 Libya   7.0      -7.0   NaN     7.69     1     0     0     0     0     0 -0.904756          NaN
+123         123            Mauritania   5.5      -2.0  39.0    19.87     0     0     0     0     0     1 -0.537831          NaN
+134         134               Myanmar   7.0      -6.0   NaN      NaN     0     0     0     1     0     0 -1.686325          NaN
+146         146                  Oman   5.5      -8.0   NaN     9.09     1     0     0     0     0     0  0.473769          NaN
+157         157                 Qatar   5.5     -10.0  41.1     0.00     1     0     0     0     0     0  1.148954          NaN
+159         159    Russian Federation   5.5       4.0  43.7    11.47     0     0     0     0     0     0 -0.917829          NaN
+160         160                Rwanda   5.5      -3.0  46.7    50.94     0     0     0     0     0     1 -0.164223          NaN
+164         164          Saudi Arabia   6.5     -10.0   NaN     0.00     1     0     0     0     0     0 -0.025977          NaN
+173         173               Somalia   7.0       0.0   NaN     8.20     0     0     0     0     0     1 -1.813052          NaN
+180         180                 Sudan   7.0      -4.0   NaN    16.84     0     0     0     0     0     1 -1.324605          NaN
+182         182             Swaziland   6.0      -9.0  50.7    22.11     0     0     0     0     0     1 -0.310528          NaN
+185         185  Syrian Arab Republic   6.5      -7.0   NaN    12.40     1     0     0     0     0     0 -0.925377          NaN
+186         186            Tajikistan   5.5      -3.0  33.6    19.59     0     0     0     0     0     0 -1.006135          NaN
+193         193               Tunisia   6.0      -4.0  40.8    19.93     1     0     0     0     0     0  0.005451          NaN
+195         195          Turkmenistan   7.0      -9.0  40.8      NaN     0     0     0     0     0     0 -1.435039          NaN
+200         200  United Arab Emirates   5.5      -8.0   NaN    22.50     1     0     0     0     0     0  1.024446          NaN
+204         204            Uzbekistan   7.0      -9.0  36.7    16.36     0     0     0     0     0     0 -1.071779          NaN
+207         207               Vietnam   6.0      -7.0  37.8    25.76     0     0     0     1     0     0 -0.656128          NaN
+210         210           Yemen, Rep.   5.5      -2.0  37.7     0.73     1     0     0     0     0     0 -0.808840          NaN
+212         212              Zimbabwe   6.0       1.0  50.1    18.15     0     0     0     0     0     1 -1.382121          NaN
+3 задание
+     Unnamed: 0          ctry  fh09  polity09  gini  fparl08  mena  lati  cari  east  sovi  afri  corr0509  Unnamed: 13
+30           30       Burundi   4.5       6.0  33.3    31.74     0     0     0     0     0     1 -1.095802          NaN
+133         133    Mozambique   3.5       5.0  47.1    34.80     0     0     0     0     0     1 -0.524405          NaN
+160         160        Rwanda   5.5      -3.0  46.7    50.94     0     0     0     0     0     1 -0.164223          NaN
+174         174  South Africa   2.0       9.0  57.8    33.92     0     0     0     0     0     1  0.332960          NaN
+187         187      Tanzania   3.5      -1.0  34.6    30.41     0     0     0     0     0     1 -0.439213          NaN
+198         198        Uganda   4.5      -1.0  42.6    30.72     0     0     0     0     0     1 -0.819751          NaN
+4 задание
+                         ctry  polity09  afri  lati
+7                   Argentina       8.0     0     1
+20                      Benin       7.0     1     0
+23                    Bolivia       7.0     0     1
+25                   Botswana       8.0     1     0
+26                     Brazil       8.0     0     1
+29               Burkina Faso       0.0     1     0
+30                    Burundi       6.0     1     0
+32                   Cameroon      -4.0     1     0
+34                 Cape Verde       NaN     1     0
+36   Central African Republic      -1.0     1     0
+37                       Chad      -2.0     1     0
+41                   Colombia       7.0     0     1
+43           Congo, Dem. Rep.       5.0     1     0
+44                Congo, Rep.      -4.0     1     0
+46              Cote d'Ivoire       0.0     1     0
+48                       Cuba      -7.0     0     1
+52                   Djibouti       2.0     1     0
+54         Dominican Republic       8.0     0     1
+55                    Ecuador       5.0     0     1
+57                El Salvador       8.0     0     1
+58          Equatorial Guinea      -5.0     1     0
+59                    Eritrea      -7.0     1     0
+61                   Ethiopia       1.0     1     0
+67                      Gabon       3.0     1     0
+68                Gambia, The      -5.0     1     0
+71                      Ghana       8.0     1     0
+77                  Guatemala       8.0     0     1
+78                     Guinea      -1.0     1     0
+79              Guinea-Bissau       6.0     1     0
+81                      Haiti       5.0     0     1
+82                   Honduras       7.0     0     1
+98                      Kenya       7.0     1     0
+108                   Lesotho       8.0     1     0
+109                   Liberia       6.0     1     0
+116                Madagascar       0.0     1     0
+117                    Malawi       6.0     1     0
+120                      Mali       7.0     1     0
+123                Mauritania      -2.0     1     0
+125                   Mayotte       NaN     1     0
+126                    Mexico       8.0     0     1
+133                Mozambique       5.0     1     0
+135                   Namibia       6.0     1     0
+142                     Niger      -3.0     1     0
+143                   Nigeria       4.0     1     0
+151                  Paraguay       8.0     0     1
+160                    Rwanda      -3.0     1     0
+163     Sao Tome and Principe       NaN     1     0
+165                   Senegal       7.0     1     0
+167                Seychelles       NaN     1     0
+168              Sierra Leone       7.0     1     0
+173                   Somalia       0.0     1     0
+180                     Sudan      -4.0     1     0
+182                 Swaziland      -9.0     1     0
+187                  Tanzania      -1.0     1     0
+190                      Togo      -4.0     1     0
+198                    Uganda      -1.0     1     0
+206             Venezuela, RB      -3.0     0     1
+211                    Zambia       7.0     1     0
+212                  Zimbabwe       1.0     1     0
+4 задание
+                      ctry  corr_round  corr0509
+0              Afghanistan       -1.55 -1.550910
+1                  Albania       -0.58 -0.580513
+2                  Algeria       -0.43 -0.434654
+3           American Samoa        0.44  0.442991
+4                  Andorra        1.31  1.307767
+..                     ...         ...       ...
+208  Virgin Islands (U.S.)        0.83  0.827850
+209     West Bank and Gaza       -0.91 -0.908451
+210            Yemen, Rep.       -0.81 -0.808840
+211                 Zambia       -0.60 -0.601142
+212               Zimbabwe       -1.38 -1.382121
+
+[213 rows x 3 columns]
+5 задание
+                      ctry  corr_round  corr0509
+0              Afghanistan       -1.55 -1.550910
+1                  Albania       -0.58 -0.580513
+2                  Algeria       -0.43 -0.434654
+3           American Samoa        0.44  0.442991
+4                  Andorra        1.31  1.307767
+..                     ...         ...       ...
+208  Virgin Islands (U.S.)        0.83  0.827850
+209     West Bank and Gaza       -0.91 -0.908451
+210            Yemen, Rep.       -0.81 -0.808840
+211                 Zambia       -0.60 -0.601142
+212               Zimbabwe       -1.38 -1.382121
+
+[213 rows x 3 columns]
+6 задание
+                      ctry  fh09        fh_status
+0              Afghanistan   6.0         Not Free
+1                  Albania   3.0      Partly Free
+2                  Algeria   5.5         Not Free
+3           American Samoa   NaN  Not categorized
+4                  Andorra   1.0             Free
+..                     ...   ...              ...
+208  Virgin Islands (U.S.)   NaN  Not categorized
+209     West Bank and Gaza   NaN  Not categorized
+210            Yemen, Rep.   5.5         Not Free
+211                 Zambia   3.5      Partly Free
+212               Zimbabwe   6.0         Not Free
+
+[213 rows x 3 columns]
+7 задание
+                 gini
+                  min   max       mean
+fh_status
+Free             24.7  74.3  38.955556
+Not Free         16.8  58.6  39.893750
+Not categorized  31.9  43.4  37.650000
+Partly Free      29.8  64.3  43.797959
+8 задание
